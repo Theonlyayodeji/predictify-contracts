@@ -1,6 +1,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 def update_claimed_checks(file_path):
     with open(file_path, 'r', encoding='utf-8') as f:
         content = f.read()
